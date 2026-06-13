@@ -1,0 +1,13 @@
+{
+  "name": "tetris-anywhere",
+  "version": "1.0.0",
+  "description": "Tetris game",
+  "main": "script.js",
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "serve": "^14.2.0"
+  }
+}

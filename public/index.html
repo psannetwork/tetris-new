@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Tetris</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="ui-container">
+        <div class="side-panel">
+            <div class="panel-box">
+                <div class="panel-label">HOLD</div>
+                <div class="canvas-container">
+                    <canvas id="hold" width="60" height="60"></canvas>
+                </div>
+            </div>
+        </div>
+        <div id="game-container">
+            <div id="message-display-main"></div>
+            <div id="message-display-combo"></div>
+            <div id="game-over-overlay" style="display:none;">
+                <div class="game-over-text">GAME OVER</div>
+                <div class="final-score">SCORE: <span id="final-score">0</span></div>
+                <button onclick="tetris.resetGame()" class="retry-btn">RETRY</button>
+            </div>
+            <canvas id="tetris" width="200" height="400"></canvas>
+        </div>
+        <div class="side-panel">
+            <div class="panel-box">
+                <div class="panel-label">NEXT</div>
+                <div class="canvas-container" id="next-container">
+                    <canvas id="next" width="60" height="240"></canvas>
+                </div>
+            </div>
+            <div id="stats">
+                <div class="stat-line"><span class="label">SCORE</span><span id="score">0</span></div>
+                <div class="stat-line"><span class="label">LEVEL</span><span id="level">1</span></div>
+            </div>
+        </div>
+    </div>
+
+    <div id="mobile-controls">
+        <div class="control-group d-pad">
+            <button id="btn-left" class="ctrl-btn">←</button>
+            <button id="btn-down" class="ctrl-btn">↓</button>
+            <button id="btn-right" class="ctrl-btn">→</button>
+        </div>
+        <div class="control-group actions">
+            <button id="btn-hold" class="ctrl-btn secondary">H</button>
+            <button id="btn-rotate-l" class="ctrl-btn">Z</button>
+            <button id="btn-rotate-r" class="ctrl-btn">X</button>
+            <button id="btn-hard-drop" class="ctrl-btn primary">⤓</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
